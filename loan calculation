@@ -5,7 +5,7 @@ import argparse
 
 def loan_calculator():
     known_parameter = argparse.ArgumentParser(
-        description="This program calculate missing loan payment value depending on entered input"
+        description="Calculate a missing loan value from the parameters you provide."
     )
     known_parameter.add_argument("-A", "--payment", type=float)
     known_parameter.add_argument("-P", "--principal", type=float)
